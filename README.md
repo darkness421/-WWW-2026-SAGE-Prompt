@@ -2,17 +2,13 @@
 
 **Structured Attribution Guarded Explanation for Explainable Deepfake Question Answering**
 
-[![Conference](https://img.shields.io/badge/ACM-WWW%202026-0066CC)](https://www2026.thewebconf.org/accepted/short-papers.html) [![Status](https://img.shields.io/badge/Status-Published-22863a)](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602271291746356)
+**ACM WWW 2026 · Published**
 
 **Jong-Chan Park, Myeongjun Kim, So-Hee Lim, Sang-Min Choi, and Gun-Woo Kim**
 
 *Proceedings of the ACM Web Conference 2026*, Short Papers, pp. 8513–8516.
 
-[Official WWW 2026 short-paper listing (srp445)](https://www2026.thewebconf.org/accepted/short-papers.html) · [Publication record (J-GLOBAL)](https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602271291746356) · [DOI / ACM Digital Library](https://doi.org/10.1145/3774904.3792898)
-
-**DOI:** `10.1145/3774904.3792898`
-
-The ACM publisher link may be temporarily inaccessible. The conference listing and bibliographic record provide alternative verification; they are not full-text copies.
+[Paper — ACM Digital Library](https://dl.acm.org/doi/abs/10.1145/3774904.3792898)
 
 ## Overview
 
